@@ -155,11 +155,11 @@ $("select").innerHTML=S.map(s=>`<option>${s[0]}</option>`).join("")+"<option>Not
 S.forEach((s,i)=>$("#flinks").insertAdjacentHTML("beforeend",`<a href="#s${i}">${s[0]}</a>`));
 const P=[
 ["Funnel Designs","Skincare launch funnel","A sample product page, offer and checkout journey.",["skincare.example","Glow starts here","Shop the set"]],
-["AI Promotional Videos","Fashion E-commerce product advert","A sample short UGC-style video concept.",["0:15 vertical ad","“Try it with me”","▶ Video placeholder"]],
-["AI Promotional Videos","Beverge product video","",[]],
+["AI Promotional Videos","Fashion E-commerce product advert","A creator style product advert showcasing fashion Bags, highlighting product details and encouraging customers to shop.",["0:15 vertical ad","“Try it with me”","▶ Video placeholder"]],
+["AI Promotional Videos","Beverage product video","A vibrant product video showcasing a beverage range, highlighting its flavours, packaging and refreshing appeal.",[]],
 ["Lead Generation Campaigns","Consultant webinar","A sample registration campaign for a coach.",["Free session","Your name and email","Save my seat"]],
 ["CRM & Automation","Service enquiry pipeline","A sample follow-up flow for a service business.",["Enquiry in","Auto reply","Booking"]],
-["Advertising Campaigns","AURA opening video ad","A sample awareness campaign across social feeds.",["Sponsored","Opening soon","Get directions"]]];
+["Advertising Campaigns","AURA opening video ad","A brand introduction video showcasing AURA's hair products, highlighting the brand's identity and creating awareness around its offerings.",["Sponsored","Opening soon","Get directions"]]];
 const M=['<img src="Sample1.png" alt="Sample screenshot">', '<video src="Video1.mp4" controls playsinline preload="metadata"></video>','<video src="Video2.mp4" controls playsinline preload="metadata"></video>','<img src="Sample2.png" alt="Sample screenshot">','<img src="Sample3.png" alt="Sample screenshot">', '<video src="Video3.mp4" controls playsinline preload="metadata"></video>'];const D=['A landing page for a new skincare set, leading visitors from the offer to checkout.', 'A short vertical advert in a creator style: a hook, the product, then a call to order.', 'A product video for a skincare brand: the problem, the product, the benefits, then where to buy.', 'A registration page for a coach’s free session, built to collect names and emails.', 'A pipeline that tracks each enquiry from first contact to booking, with follow-up reminders.', 'A short video advert announcing a store opening and inviting people nearby to visit.'];
 $(".work").innerHTML=[1,2,5,0,3,4].map(i=>{const p=P[i];return`<article data-i="${i}"><p class="tag">${p[0]}</p><h3>${p[1]}</h3><p>${D[i]}</p>${M[i]}</article>`}).join("");
 $(".filters").innerHTML=["All",...new Set(P.map(p=>p[0]))].map((c,i)=>`<button aria-pressed="${!i}">${c}</button>`).join("");
