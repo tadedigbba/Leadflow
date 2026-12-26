@@ -118,7 +118,7 @@ footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;margin-
 
 <section id="contact" class="two">
 <div><p class="tag">Contact</p><h2>Tell us about your business.</h2>
-<p class="sub">Email:Leadgency@gmail.com</p></div>
+<p class="sub">Email:leadflowgency@gmail.com</p></div>
 <form>
 <label>Full name<input required name="name" autocomplete="name"></label>
 <label>Email address<input required type="email" name="email" autocomplete="email"></label>
@@ -164,7 +164,7 @@ $("#menu").onclick=()=>nav(!$("#links").classList.contains("open"));
 $("#links").onclick=e=>{if(e.target.tagName==="A")nav(false)};
 addEventListener("hashchange",()=>{const d=$(location.hash||"#home");if(d&&d.tagName==="DETAILS")d.open=true});
 // BACKEND: send the form data to Formspree, Supabase or a Make.com webhook here.
-$("#contact form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);location.href="mailto:Leadgency@gmail.com?subject="+encodeURIComponent("Website enquiry: "+f.get("service"))+"&body="+encodeURIComponent([...f].map(([k,v])=>k+": "+v).join("\n"))};
+$("#contact form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);location.href="mailto:leadflowgency@gmail.com?subject="+encodeURIComponent("Website enquiry: "+f.get("service"))+"&body="+encodeURIComponent([...f].map(([k,v])=>k+": "+v).join("\n"))};
 </script>
 </body>
 </html>
