@@ -164,7 +164,7 @@ $("#menu").onclick=()=>nav(!$("#links").classList.contains("open"));
 $("#links").onclick=e=>{if(e.target.tagName==="A")nav(false)};
 addEventListener("hashchange",()=>{const d=$(location.hash||"#home");if(d&&d.tagName==="DETAILS")d.open=true});
 // BACKEND: send the form data to Formspree, Supabase or a Make.com webhook here.
-$("#contact form").onsubmit=e=>{e.preventDefault();$("#status").textContent="Details checked. Nothing was sent: connect a backend to receive enquiries."};
+$("#contact form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);location.href="mailto:Leadgency@gmail.com?subject="+encodeURIComponent("Website enquiry: "+f.get("service"))+"&body="+encodeURIComponent([...f].map(([k,v])=>k+": "+v).join("\n"))};
 </script>
 </body>
 </html>
